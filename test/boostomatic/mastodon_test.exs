@@ -3,6 +3,7 @@ defmodule Boostomatic.MastodonTest do
 
   # bucket this into the backend CI leg: bare `ExUnit.Case` skips the tag the extension case templates apply, so without it this also runs in the federation job catch-all
   @moduletag :backend
+  @moduletag :bypass
   # use Boostomatic.DataCase
   use Oban.Testing, repo: Bonfire.Common.Repo
   use Bonfire.Common.Settings
